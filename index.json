@@ -1,1 +1,48 @@
-{"packages":[]}
+{
+  "packages": [
+    {
+      "package": "CertRenew",
+      "version": "0.1.0-1",
+      "dname": "CertRenew",
+      "desc": "Issues and renews DSM's Let's Encrypt certificate by DNS through Cloudflare's API, with no port 80, and installs it in DSM as its own certificate.",
+      "maintainer": "algebur",
+      "distributor": "algebur",
+      "os_min_ver": "7.0-40000",
+      "thumbnail": [
+        "https://algebur.github.io/synology-packages/CertRenew.png"
+      ],
+      "link": "https://github.com/algebur/synology-packages/releases/download/certrenew-0.1.0-1/CertRenew-0.1.0-1.spk",
+      "md5": "70bd9424106aa3906741b6734874e1ae",
+      "sha256": "abf5d7baa62954c5a214350a1aacfb74494dd75da607da773b7d7ff58c96f6ad",
+      "size": 3000320,
+      "qinst": true,
+      "qstart": true,
+      "qupgrade": true,
+      "start": true,
+      "thirdparty": true,
+      "beta": false
+    },
+    {
+      "package": "NetDisk",
+      "version": "0.3.0-7",
+      "dname": "NetDisk",
+      "desc": "Attaches a network disk over iSCSI into a shared folder at every boot and keeps it there; holds Synology Drive while the disk is absent.",
+      "maintainer": "algebur",
+      "distributor": "algebur",
+      "os_min_ver": "7.0-40000",
+      "thumbnail": [
+        "https://algebur.github.io/synology-packages/NetDisk.png"
+      ],
+      "link": "https://github.com/algebur/synology-packages/releases/download/netdisk-0.3.0-7/NetDisk-0.3.0-7.spk",
+      "md5": "be4c98452a583e275cfad3b7d3f7282f",
+      "sha256": "808b6f4bd0e2236b10eb322bff265d29b5ebf7287ecbec82889245a9f4b04f25",
+      "size": 1669120,
+      "qinst": true,
+      "qstart": true,
+      "qupgrade": true,
+      "start": true,
+      "thirdparty": true,
+      "beta": false
+    }
+  ]
+}
